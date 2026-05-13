@@ -1,0 +1,48 @@
+{
+  "medicos": [
+    {
+      "id": "m1",
+      "nombre": "Dra. Teresa Brand de Cohen",
+      "especialidad": "Dermatología Clínica",
+      "matricula": "M.P. 4521",
+      "disponibilidad": ["Lunes", "Miércoles", "Viernes"]
+    },
+    {
+      "id": "m2",
+      "nombre": "Dra. Amalia Solórzano",
+      "especialidad": "Cosmiatría Médica",
+      "matricula": "M.P. 7812",
+      "disponibilidad": ["Martes", "Jueves"]
+    }
+  ],
+  "servicios": [
+    {
+      "id": "s1",
+      "nombre": "Consulta Dermatológica General",
+      "categoria": "Dermatología Clínica",
+      "duracion": "30 min",
+      "descripcion": "Evaluación completa de la piel, diagnóstico de patologías cutáneas y prescripción médica médica personalizada."
+    },
+    {
+      "id": "s2",
+      "nombre": "Peeling Químico Médico",
+      "categoria": "Cosmiatría Médica",
+      "duracion": "45 min",
+      "descripcion": "Procedimiento de renovación celular profunda para tratar manchas, secuelas de acné y líneas de expresión finas."
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "paciente": "Mariana R. de San Miguel",
+      "estrellas": 5,
+      "comentario": "Excelente la atención de la Dra. Teresa. Me explicó detalladamente mi tratamiento para la rosácea y en semanas vi cambios increíbles. Súper profesionales."
+    },
+    {
+      "id": "r2",
+      "paciente": "Juan Pablo F.",
+      "estrellas": 5,
+      "comentario": "El sistema automático de turnos es comodísimo. Fui al centro en Monteagudo 686 y me atendieron puntual. Altamente recomendable."
+    }
+  ]
+}
