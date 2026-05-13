@@ -16,12 +16,12 @@ export default function TurnosPage() {
       </section>
 
       {/* Booking Engine */}
-      <section className="py-12 px-4 -mt-10 relative z-10">
+      <section className="py-16 px-4 relative z-10">
         <BookingEngine />
       </section>
 
       {/* Aclaraciones */}
-      <section className="py-12 px-4">
+      <section className="pb-24 px-4">
         <div className="max-w-2xl mx-auto space-y-6">
           <div className="bg-white p-6 rounded-2xl border border-primary-light/40 shadow-sm flex gap-4 items-start">
             <Info className="text-secondary-slate shrink-0" size={24} />

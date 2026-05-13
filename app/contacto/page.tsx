@@ -1,5 +1,13 @@
 import React from 'react';
-import { MapPin, Phone, MessageCircle, Clock, Camera, Share2 } from 'lucide-react';
+import { MapPin, Phone, MessageCircle, Clock } from 'lucide-react';
+
+const InstagramIcon = ({ size = 20 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+);
+
+const FacebookIcon = ({ size = 20 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+);
 
 export default function ContactoPage() {
   return (
@@ -72,10 +80,10 @@ export default function ContactoPage() {
                 <h4 className="font-bold text-primary-dark mb-4">Comunidad CEDEC</h4>
                 <div className="flex gap-4">
                   <a href="https://instagram.com/cedec_" className="flex items-center gap-2 bg-primary-light/10 hover:bg-primary-light/20 text-primary-dark px-6 py-3 rounded-xl transition-colors font-medium">
-                    <Camera size={20} /> Instagram
+                    <InstagramIcon size={20} /> Instagram
                   </a>
                   <a href="https://facebook.com/cedec.tucuman" className="flex items-center gap-2 bg-primary-light/10 hover:bg-primary-light/20 text-primary-dark px-6 py-3 rounded-xl transition-colors font-medium">
-                    <Share2 size={20} /> Facebook
+                    <FacebookIcon size={20} /> Facebook
                   </a>
                 </div>
               </div>

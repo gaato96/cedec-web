@@ -22,7 +22,7 @@ export default function StaffPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row gap-12 items-center bg-primary-light/5 rounded-3xl p-8 md:p-12 border border-primary-light/30">
             <div className="w-full lg:w-1/3 aspect-[4/5] bg-primary-light/20 rounded-2xl overflow-hidden flex items-center justify-center relative">
-              <Image src="/assets/doctor-teresa.png" alt="Dra. Teresa Brand de Cohen" fill className="object-cover" />
+              <Image src="/equipo.png" alt="Dra. Teresa Brand de Cohen" fill className="object-cover object-top" />
             </div>
             <div className="w-full lg:w-2/3">
               <span className="inline-block bg-primary-dark text-white text-xs px-3 py-1 rounded-full font-semibold tracking-wide uppercase mb-4">

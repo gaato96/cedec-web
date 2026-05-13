@@ -82,8 +82,8 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="flex flex-col lg:flex-row items-center gap-16">
             <div className="w-full lg:w-1/2">
-              <div className="aspect-square md:aspect-video lg:aspect-square bg-primary-light/20 rounded-3xl border border-white/10 flex items-center justify-center p-12">
-                 <ShieldCheck size={120} className="text-primary-light/50" />
+              <div className="aspect-square md:aspect-video lg:aspect-square bg-primary-light/20 rounded-3xl border border-white/10 overflow-hidden relative shadow-2xl">
+                 <Image src="/assets/mole-check.png" alt="Control de lunares CEDEC" fill className="object-cover" />
               </div>
             </div>
             <div className="w-full lg:w-1/2">
